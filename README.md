@@ -27,7 +27,8 @@ SubLB API 的公开 Demo 仓库。
 - `openai/README.md`：OpenAI / GPT / Codex 接入口径
 - `gemini/README.md`：Gemini 接入口径
 - `anthropic/README.md`：Claude / Anthropic 接入口径
-- `grok/README.md`：Grok 图片与视频接入、价格口径、异步轮询、注意事项
+- `grok/对接文档.md`：给拿到 Key 的用户。文本、生图、改图、视频，按余额扣费
+- `grok/README.md`：Grok 视频接入细节
 - `grok/grok-image/README.md`：Grok 图片生成、图片编辑与 Cloudflare R2 结果转存
 - `seedance/README.md`：Seedance 视频接入、按次/按秒计费区分、对接 demo、注意事项
 - `mason1-speech/README.md`：mason1 语音转文字与文字转语音的调用方式。不是 SubLB `/v1` 接口
